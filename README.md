@@ -1,6 +1,6 @@
 # Olá! Seja bem-vindo(a) ao meu GitHub 👋
 
-## Desenvolvedor Back-end Júnior | Java | Spring Boot
+## Desenvolvedor Back-end Júnior | Java |  Spring Boot
 
 Sou desenvolvedor em início de carreira, formado e focado em desenvolvimento back-end. Tenho interesse em construir aplicações, desenvolver APIs REST e criar soluções utilizando boas práticas de programação.
 
